@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Reservation Form</title>
+</head>
+<body>
+<h1>Make a Reservation</h1>
+
+<form th:action="@{/reservation}" th:object="${reservation}" method="post">
+  <div>
+    <label>Customer Email:</label>
+    <input type="email" th:field="*{customerEmail}" />
+    <div th:if="${#fields.hasErrors('customerEmail')}" th:errors="*{customerEmail}"></div>
+  </div>
+
+  <div>
+    <label>Select Ticket:</label>
+    <select th:field="*{ticketId}">
+      <option th:each="t : ${tickets}" th:value="${t.id}" th:text="${t.flightNumber + ' - ' + t.origin + '->' + t.destination + ' ($' + t.price + ')'}"></option>
+    </select>
+    <div th:if="${#fields.hasErrors('ticketId')}" th:errors="*{ticketId}"></div>
+  </div>
+
+  <div>
+    <label>Travel Date:</label>
+    <input type="date" th:field="*{travelDate}" />
+    <div th:if="${#fields.hasErrors('travelDate')}" th:errors="*{travelDate}"></div>
+  </div>
+
+  <div>
+    <label>Passengers:</label>
+    <input type="number" th:field="*{passengers}" min="1" />
+    <div th:if="${#fields.hasErrors('passengers')}" th:errors="*{passengers}"></div>
+  </div>
+
+  <div>
+    <button type="submit">Book</button>
+  </div>
+</form>
+
+</body>
+</html>

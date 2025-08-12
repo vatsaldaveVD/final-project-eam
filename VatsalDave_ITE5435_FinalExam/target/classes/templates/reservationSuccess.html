@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Reservation Success</title>
+</head>
+<body>
+<h1>Reservation Booked</h1>
+<div>
+  <p>Reservation Id: <span th:text="${reservation.id}"></span></p>
+  <p>Customer Email: <span th:text="${reservation.customerEmail}"></span></p>
+  <p>Total Price: $<span th:text="${reservation.totalPrice}"></span></p>
+  <p>Status: <span th:text="${reservation.status}"></span></p>
+</div>
+<p><a href="/reservation">Make another reservation</a></p>
+</body>
+</html>

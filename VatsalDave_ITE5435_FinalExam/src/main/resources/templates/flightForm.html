@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Flight Booking</title>
+</head>
+<body>
+	<h1>Fill your Details</h1>
+	<form th:action="@{/flight/submit}" th:object="${flightForm}"
+		method="post">
+
+		First Name: <input type="text" th:field="*{firstName}" required /><br />
+		<br /> Last Name: <input type="text" th:field="*{lastName}" required /><br />
+		<br /> No. of Passengers: <input type="number"
+			th:field="*{passengers}" min="1" required /><br />
+		<br /> Select Your Class: <select th:field="*{travelClass}">
+			<option value="">-- Select --</option>
+			<option value="Economy Class">Economy Class</option>
+			<option value="Business Class">Business Class</option>
+			<option value="First Class">First Class</option>
+		</select><br /><br /> Phone Number: <input type="text" th:field="*{phoneNumber}" required /><br />
+		<br /> Time: <input type="time" th:field="*{time}" required /><br />
+		<br /> Date of Departing: <input type="date"
+			th:field="*{departureDate}" required /><br />
+		<br />
+
+		<button type="submit">Next</button>
+	</form>
+</body>
+</html>

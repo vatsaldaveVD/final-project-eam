@@ -1,0 +1,10 @@
+{
+  "id" : "689a9f44546588be2a47e42d",
+  "firstName" : "Vatsal",
+  "lastName" : "Dave",
+  "passengers" : 3,
+  "travelClass" : "Business Class",
+  "phoneNumber" : "1234567890",
+  "time" : [ 11, 58 ],
+  "departureDate" : [ 2025, 8, 13 ]
+}

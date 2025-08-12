@@ -1,0 +1,16 @@
+[
+  {
+    "flightNumber": "HA100",
+    "origin": "YYZ",
+    "destination": "NYC",
+    "price": 150.0,
+    "departureTime": "2025-09-01T09:30:00"
+  },
+  {
+    "flightNumber": "HA200",
+    "origin": "LAX",
+    "destination": "YYZ",
+    "price": 220.0,
+    "departureTime": "2025-09-02T14:00:00"
+  }
+]
